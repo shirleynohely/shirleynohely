@@ -1,10 +1,5 @@
 ### hey there 👋
 
-
-<a href="https://www.linkedin.com/in/shirley-nohely/" target="_blank">
-  <img align="left" alt="Shirley Nohely's LinkedIN" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg" />
-</a>
-
 <br />
 <br />
 I'm Shirley Nohely, a systems engineer 👩‍💻 with experience in IT project management, process improvement and web development.
